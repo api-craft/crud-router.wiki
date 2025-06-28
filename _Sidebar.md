@@ -1,0 +1,18 @@
+# 📚 Sidebar
+
+- [Getting Started](#-getting-started-with-apicraftcrud-router)
+- [Installation](#-installation)
+- [Basic Setup](#-basic-setup)
+- [Configuration Options](#-configuration-options)
+- [Lifecycle Hooks](#-lifecycle-hooks)
+- [Middleware Example](#-middleware-example)
+- [Advanced Query Support](#-advanced-query-support)
+- [Projection & Population](#-projection--population)
+- [Bulk Operations](#-bulk-operations)
+- [Example API Routes](#-example-api-routes)
+- [Tips](#-tips)
+- [Test Your API](#-test-your-api)
+- [Example Project Repo](#-example-project-repo)
+- [Contributing](#-contributing)
+- [Stay Connected](#-stay-connected)
+- [License](#-license)
