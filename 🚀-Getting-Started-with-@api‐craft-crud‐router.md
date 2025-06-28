@@ -1,6 +1,3 @@
-
-# 🚀 Getting Started with @api-craft/crud-router
-
 Welcome to the official **@api-craft/crud-router** wiki! This guide will walk you through setting up your first CRUD API using Express and Mongoose with zero boilerplate.
 
 ---
@@ -190,4 +187,4 @@ curl http://localhost:3000/api/products?price[gt]=50
 ## 🛠 Example Project Repo
 
 A full working demo is available here:  
-👉 [https://github.com/api-craft/food-dashboard](#) *(replace with actual link)*
+👉 [https://github.com/api-craft/api-craft](https://github.com/api-craft/api-craft]) *(replace with actual link)*
