@@ -147,9 +147,9 @@ GET /api/products?price[gt]=100&category=electronics
 
 Supported routes:
 
-- `POST /bulk-create`  
-- `PATCH /bulk-update`  
-- `DELETE /bulk-delete`
+- `POST /`  
+- `PUT /bulk`  
+- `DELETE /bulk`
 
 Each accepts an array of objects or IDs as appropriate.
 
@@ -161,12 +161,11 @@ Each accepts an array of objects or IDs as appropriate.
 |--------|-------|-------------|
 | `GET` | `/api/products` | Get all with filtering and pagination |
 | `GET` | `/api/products/:id` | Get single item |
-| `POST` | `/api/products` | Create new item |
-| `PATCH` | `/api/products/:id` | Update item |
+| `POST` | `/api/products` | Create new item (single / bulk) |
+| `PUT` | `/api/products/:id` | Update item |
 | `DELETE` | `/api/products/:id` | Delete item |
-| `POST` | `/api/products/bulk-create` | Bulk create |
-| `PATCH` | `/api/products/bulk-update` | Bulk update |
-| `DELETE` | `/api/products/bulk-delete` | Bulk delete |
+| `PUT` | `/api/products/bulk` | Bulk update |
+| `DELETE` | `/api/products/bulk` | Bulk delete |
 
 ---
 
@@ -191,4 +190,4 @@ curl http://localhost:3000/api/products?price[gt]=50
 ## 🛠 Example Project Repo
 
 A full working demo is available here:  
-👉 [https://github.com/your-org/crud-router-demo](#) *(replace with actual link)*
+👉 [https://github.com/api-craft/food-dashboard](#) *(replace with actual link)*
