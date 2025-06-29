@@ -1,5 +1,3 @@
----
-
 ## 🙌 Contributing
 
 Found a bug, have a feature request, or want to improve the docs?  
